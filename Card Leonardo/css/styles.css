@@ -1,0 +1,71 @@
+:root {
+    --color--green:#39E68D;
+    --color--white:hsl(0, 0%, 100%);
+    --color--blue700:#317f8d;
+    --color--blue800:#39CCE6;
+    --color--blue900:#017BE6;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color--blue900);
+}
+
+.card {
+    margin: 20px auto;
+    padding: 20px ;
+    width: 400px;
+    min-height: 800px;
+    background-color: var(--color--blue800);
+    text-align: center;
+    color: var(--color--white);
+    border-radius: 15px;
+}
+
+.card img {
+    border-radius: 100%;
+}
+
+.card h2 {
+    color: var(--color--white);
+    font-weight: 500;
+}
+
+.card h4 {
+    color: var(--color--green);
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.card p {
+    font-size: 14;
+    color: var(--color--white);
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.card a {
+    background-color: var(--color--blue700);
+    display: inline-block;
+    width: 350px;
+    height: 40px;
+    margin: 10px auto;
+    align-content: center;
+    text-decoration: none;
+    border-radius: 7px;
+    color: var(--color--white);
+    font-weight: 700;
+    transition: .5seg;
+
+}
+
+.card a:hover{
+    background-color: var(--color--green);
+    color: var(--color--blue700);
+}
